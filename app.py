@@ -12,9 +12,21 @@ CORS(app)
 
 @app.route('/')
 def home():
-    return redirect("https://cyberboysumanjay.github.io/JioSaavnAPI/")
-
-
+    return """
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>XNS MUSIC API</title>
+    </head>
+    <body>
+        <h1>XNS MUSIC API</h1>
+        <h2>API Status: ONLINE</h2>
+        <p>Powered by XNS</p>
+        <a href="/song/?query=Arijit">Test API</a>
+    </body>
+    </html>
+    """
+    
 @app.route('/song/')
 def search():
     lyrics = False
